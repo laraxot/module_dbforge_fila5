@@ -1,3 +1,16 @@
+<<<<<<< HEAD
+=======
+# ==============================================
+# LARAXOT MODULE DBFORGE - .GITIGNORE
+# ==============================================
+# Modulo DbForge Laraxot - Template standardizzato
+# Ultimo aggiornamento: 2025-01-31
+# ==============================================
+
+# ==============================================
+# DEPENDENCIES & PACKAGES
+# ==============================================
+>>>>>>> laraxot/dev
 /vendor/
 /vendor
 /node_modules/
@@ -8,12 +21,26 @@ yarn.lock
 composer.lock
 yarn-error.log
 npm-debug.log
+<<<<<<< HEAD
+=======
+
+# ==============================================
+# BUILD & COMPILED FILES
+# ==============================================
+>>>>>>> laraxot/dev
 /build
 /build/
 build/
 dist/
 docs/cache/
 cache/
+<<<<<<< HEAD
+=======
+
+# ==============================================
+# CACHE & TEMPORARY FILES
+# ==============================================
+>>>>>>> laraxot/dev
 *.cache
 *.lock
 *.phar
@@ -26,11 +53,25 @@ cache/
 v8-compile-cache-*
 .php-cs-fixer.cache
 .phpunit.result.cache
+<<<<<<< HEAD
+=======
+
+# ==============================================
+# LOG FILES
+# ==============================================
+>>>>>>> laraxot/dev
 *.log
 error_log
 npm-debug.log*
 yarn-error.log*
 lerna-debug.log*
+<<<<<<< HEAD
+=======
+
+# ==============================================
+# LARAVEL SPECIFIC
+# ==============================================
+>>>>>>> laraxot/dev
 bootstrap/compiled.php
 app/storage/
 public/storage
@@ -41,14 +82,35 @@ storage/*.key
 .env
 .env.*
 !.env.example
+<<<<<<< HEAD
+=======
+
+# ==============================================
+# ENVIRONMENT & CONFIGURATION
+# ==============================================
+>>>>>>> laraxot/dev
 Homestead.yaml
 Homestead.json
 /.vagrant
 /.idea
 .phpintel
+<<<<<<< HEAD
 .git-rewrite/
 .git-rewrite
 .git-blame-ignore-revs
+=======
+
+# ==============================================
+# GIT SPECIFIC
+# ==============================================
+.git-rewrite/
+.git-rewrite
+.git-blame-ignore-revs
+
+# ==============================================
+# SYSTEM FILES
+# ==============================================
+>>>>>>> laraxot/dev
 .DS_Store
 .DS_Store?
 ._*
@@ -56,6 +118,13 @@ Homestead.json
 .Trashes
 ehthumbs.db
 Thumbs.db
+<<<<<<< HEAD
+=======
+
+# ==============================================
+# BACKUP FILES
+# ==============================================
+>>>>>>> laraxot/dev
 *.old
 *.old1
 *.old2
@@ -66,17 +135,44 @@ Thumbs.db
 *.bak
 *.bakcup
 *.new
+<<<<<<< HEAD
 .windsurf/
 .cursor/
 .phpstorm.meta.php
 docs/phpstan/
 lang/lang/
 resources/lang/
+=======
+
+# ==============================================
+# DEVELOPMENT TOOLS
+# ==============================================
+.windsurf/
+.cursor/
+.phpstorm.meta.php
+
+# ==============================================
+# DOCUMENTATION CACHE
+# ==============================================
+docs/phpstan/
+docs/cache/
+
+# ==============================================
+# LANGUAGE FILES
+# ==============================================
+lang/lang/
+resources/lang/
+
+# ==============================================
+# OLD DIRECTORIES (LEGACY CLEANUP)
+# ==============================================
+>>>>>>> laraxot/dev
 resources/views/Components_old/
 database/Migrations_old/
 database/Seeders_old/
 database/Factories_old/
 database_old/
+<<<<<<< HEAD
 config/local.php
 config/development.php
 storage/dbforge/
@@ -86,6 +182,35 @@ test_migrations.sql
 *.fila2
 laravel
 public_html
+=======
+
+# ==============================================
+# MODULE SPECIFIC - DBFORGE
+# ==============================================
+# File di configurazione locale
+config/local.php
+config/development.php
+
+# Cache database forge
+storage/dbforge/
+storage/migrations/
+
+# File di test database
+dbforge_test_data.json
+test_migrations.sql
+
+# ==============================================
+# END OF DBFORGE .GITIGNORE
+# ==============================================
+
+# 🚫 File specifici del progetto
+*.fila2
+laravel
+public_html
+# -----------------------------------------------------------------------------
+# Copie residue da merge/rebase o editor (mai committare — es. `.agent~HEAD`, `*.md~head`)
+# -----------------------------------------------------------------------------
+>>>>>>> laraxot/dev
 *~HEAD
 *~BASE
 *~LOCAL
@@ -93,6 +218,12 @@ public_html
 *.orig
 *.rej
 *~head
+<<<<<<< HEAD
+=======
+
+
+# Artefatti audit vietati (rule: tests-auditcoverage-forbidden)
+>>>>>>> laraxot/dev
 tests/AuditCoverage/
 audit-coverage/
 .claude-audit/
