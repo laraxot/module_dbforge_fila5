@@ -76,6 +76,9 @@ Homestead.json
 /.vagrant
 /.idea
 .phpintel
+.git-rewrite/
+.git-rewrite
+.git-blame-ignore-revs
 
 # ==============================================
 # GIT SPECIFIC
@@ -108,6 +111,12 @@ Thumbs.db
 *.bak
 *.bakcup
 *.new
+.windsurf/
+.cursor/
+.phpstorm.meta.php
+docs/phpstan/
+lang/lang/
+resources/lang/
 
 # ==============================================
 # DEVELOPMENT TOOLS
@@ -136,6 +145,15 @@ database/Migrations_old/
 database/Seeders_old/
 database/Factories_old/
 database_old/
+config/local.php
+config/development.php
+storage/dbforge/
+storage/migrations/
+dbforge_test_data.json
+test_migrations.sql
+*.fila2
+laravel
+public_html
 
 # ==============================================
 # MODULE SPECIFIC - DBFORGE
@@ -171,3 +189,12 @@ public_html
 *.rej
 *~head
 
+
+# Artefatti audit vietati (rule: tests-auditcoverage-forbidden)
+tests/AuditCoverage/
+audit-coverage/
+.claude-audit/
+
+# screenshot di comparazione visiva (artefatti locali)
+docs/project/visual-comparison/
+docs/visual-comparison/
