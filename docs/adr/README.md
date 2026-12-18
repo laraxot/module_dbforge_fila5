@@ -21,3 +21,9 @@ Formato condiviso: [regola ADR e contratti](../../../Xot/docs/rules/action-behav
 ## Decisioni
 
 Nessuna decisione registrata.
+
+## Altri ADR della cartella
+
+Voci aggiunte il 2026-12-18 perché l'indice non le citava (gate `PackagesHaveContractsAndAdrTest`). Le copie `superseded` rimandano al file numerato.
+
+- [Indice ADR — DbForge](index.md)
