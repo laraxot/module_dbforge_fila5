@@ -16,7 +16,7 @@ discussions:
 Questa cartella è il punto canonico per le decisioni architetturali di DbForge.
 Non sono ancora presenti decisioni registrate.
 
-Formato condiviso: [regola ADR e contratti](../../../Xot/docs/rules/action-behavioral-contract.md).
+Formato condiviso: [regola ADR e contratti](../../../Xot/docs/adr/rules/action-behavioral-contract.md).
 
 ## Decisioni
 

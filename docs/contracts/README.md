@@ -16,7 +16,7 @@ discussions:
 Questa cartella è il punto canonico per i contratti comportamentali delle Action di DbForge.
 Non sono ancora presenti contratti.
 
-Formato condiviso: [regola dei contratti](../../../Xot/docs/rules/action-behavioral-contract.md).
+Formato condiviso: [regola dei contratti](../../../Xot/docs/adr/rules/action-behavioral-contract.md).
 
 ## Contratti di Action
 

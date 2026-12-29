@@ -1,3 +1,10 @@
+---
+title: "DbForge — in avvio"
+type: note
+created: 2026-01-20
+updated: 2026-12-28
+---
+
 # DbForge — in avvio
 
 Repository in avvio del futuro modulo DbForge per Laraxot: allo stato attuale contiene solo documentazione (`docs/adr/`, `docs/contracts/`) e `.gitignore`. Nessun codice.

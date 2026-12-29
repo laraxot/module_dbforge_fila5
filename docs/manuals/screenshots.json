@@ -1,0 +1,6 @@
+{
+  "module": "DbForge",
+  "ui": false,
+  "reason": "Il modulo contiene solo documentazione: nessun app/, module.json, rotta o pannello Filament, quindi nessuna pagina da fotografare.",
+  "shots": []
+}
